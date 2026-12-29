@@ -41,6 +41,13 @@ yarn-error.log
 testem.log
 /typings
 
+# local environment and credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+
 # System Files
 .DS_Store
 Thumbs.db
